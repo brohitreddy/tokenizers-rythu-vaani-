@@ -1,0 +1,173 @@
+<!DOCTYPE html><html lang="en" class="dark"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>1. Intro Splash (Gold Spatial) — RythuVaani (రైతువాణి)</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="d2c73407c5f86c2b===../../design-systems/rythuvaani-gold/tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#F5D076',
+        'on-primary': '#11161A',
+        'gold-core': '#FFF6D6',
+        'amber-gold': '#D4A143',
+        'bronze-dust': '#7A5C28',
+        'warning-container': '#241D11',
+        'on-warning-container': '#F5D076',
+        'background': '#0D1014',
+        'mist-mid': '#1D242B',
+        'mist-edge': '#2A323A',
+        'on-background': '#F5F4EF',
+        'surface': '#0E1216',
+        'on-surface': '#F5F4EF',
+        'surface-subtle': '#161C22',
+        'on-surface-subtle': '#CBD2D9',
+        'on-surface-muted': '#9DA6B0',
+        'hairline': '#232A31',
+        'outline': '#38414B',
+        'emerald-dot': '#34D399',
+        'success-container': '#0E221B',
+        'on-success-container': '#6EE7B7',
+        'card-ivory': '#F8F7F2',
+        'card-ink': '#11161A',
+        'card-ink-muted': '#4B5563',
+        'card-border': '#E2DFD5',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'md': '12px',
+        'lg': '18px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '8px',
+        'gutter-sm': '12px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '36px',
+      },
+      fontFamily: {
+        'display': ['"Space Grotesk"', 'sans-serif'],
+        'headline': ['"Space Grotesk"', 'sans-serif'],
+        'title': ['"Space Grotesk"', 'sans-serif'],
+        'body': ['"Space Grotesk"', 'sans-serif'],
+        'label': ['"Space Grotesk"', 'sans-serif'],
+        'telugu': ['"Noto Sans Telugu"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-sm': ['28px', { lineHeight: '36px', letterSpacing: '-0.4px', fontWeight: '600' }],
+        'headline-lg': ['22px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'headline-md': ['18px', { lineHeight: '26px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-md': ['15px', { lineHeight: '22px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', fontWeight: '400' }],
+        'label-lg': ['13px', { lineHeight: '18px', letterSpacing: '0.6px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '1.2px', fontWeight: '500' }],
+        'telugu-lg': ['17px', { lineHeight: '26px', fontWeight: '600' }],
+        'telugu-md': ['15px', { lineHeight: '24px', fontWeight: '500' }],
+        'telugu-sm': ['13px', { lineHeight: '20px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '240ms',
+        'orb-pulse': '3200ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'orb-pulse': 'ease-in-out',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Telugu:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    .atmospheric-canvas {
+      background:
+        radial-gradient(circle at 50% 48%, rgba(245, 208, 118, 0.08) 0%, rgba(13, 16, 20, 0) 42%),
+        radial-gradient(ellipse at 12% 18%, rgba(42, 50, 58, 0.55) 0%, rgba(13, 16, 20, 0) 55%),
+        radial-gradient(ellipse at 88% 82%, rgba(29, 36, 43, 0.65) 0%, rgba(13, 16, 20, 0) 55%),
+        #0D1014;
+    }
+    .smoked-glass {
+      background: rgba(14, 18, 22, 0.72);
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      box-shadow: 0 0 60px -12px rgba(245, 208, 118, 0.22), inset 0 1px 0 rgba(255, 246, 214, 0.12);
+    }
+    .enter-pill {
+      background: linear-gradient(180deg, rgba(28, 34, 41, 0.92) 0%, rgba(16, 20, 25, 0.96) 100%);
+      border: 1px solid rgba(245, 208, 118, 0.34);
+      box-shadow:
+        inset 0 1px 0 rgba(255, 246, 214, 0.18),
+        0 8px 24px -6px rgba(0, 0, 0, 0.75);
+      transition: border-color 180ms ease, background 180ms ease, box-shadow 180ms ease, transform 180ms ease;
+    }
+    .group:hover .enter-pill {
+      background: linear-gradient(180deg, rgba(38, 44, 52, 0.95) 0%, rgba(22, 27, 33, 0.98) 100%);
+      border-color: rgba(245, 208, 118, 0.65);
+      box-shadow:
+        inset 0 1px 0 rgba(255, 246, 214, 0.28),
+        0 12px 28px -6px rgba(245, 208, 118, 0.2);
+    }
+  </style>
+</head>
+<body class="atmospheric-canvas text-on-background font-body antialiased min-h-screen flex flex-col items-center justify-center relative overflow-hidden">
+
+  <!-- Ambient Golden-White Dust Speckles -->
+  <svg id="ambient-dust" class="pointer-events-none fixed inset-0 w-full h-full opacity-60" aria-hidden="true"></svg>
+
+  <!-- Open Floating Hero (Expanding Hero Start State — No Box) -->
+  <main class="relative z-10 w-full max-w-[1280px] px-gutter-md flex flex-col items-center justify-center">
+    <a href="../rythuvaani-gold-idle/MainWorkspaceGold.html" data-transition="expanding-hero" aria-label="Enter RythuVaani Voice Workspace" class="group w-full max-w-[360px] py-gutter-xl flex flex-col items-center gap-gutter-lg text-center transition-all duration-state-change hover:scale-[1.03]">
+      <!-- Sprout + Wave Glyph with Ambient Halo -->
+      <div class="w-20 h-20 rounded-full bg-primary/10 flex items-center justify-center shadow-[0_0_64px_rgba(245,208,118,0.28)]">
+        <svg width="34" height="34" viewBox="0 0 28 28" fill="none" aria-hidden="true">
+          <path d="M14 23V12" stroke="#34D399" stroke-width="2" stroke-linecap="round"></path>
+          <path d="M14 12C14 8 17.2 5 21.5 5C21.5 9 18.4 12 14 12Z" fill="#34D399"></path>
+          <path d="M14 15C14 11.5 11 9 7 9C7 12.6 10 15 14 15Z" fill="#FFF6D6"></path>
+          <path d="M4 19.5C6.5 18 9 21 11.5 19.5M16.5 19.5C19 18 21.5 21 24 19.5" stroke="#F5D076" stroke-width="1.5" stroke-linecap="round"></path>
+        </svg>
+      </div>
+
+      <!-- Tracked-out Uppercase Wordmark + Telugu -->
+      <div class="flex flex-col items-center gap-1.5">
+        <span class="font-headline text-headline-lg text-on-surface tracking-widest uppercase" data-design-text-token="headline-lg">RYTHUVAANI</span>
+        <span class="font-telugu text-telugu-lg text-primary" data-design-text-token="telugu-lg">రైతువాణి</span>
+      </div>
+
+      <!-- Tactile Entry Pill -->
+      <div class="enter-pill inline-flex items-center gap-2.5 rounded-full px-6 py-2.5">
+        <span class="font-label text-label-sm font-medium uppercase tracking-widest text-gold-core" data-design-text-token="label-sm">TAP TO ENTER</span>
+        <span class="material-symbols-outlined text-[15px] text-primary transition-transform duration-200 group-hover:translate-x-0.5" aria-hidden="true">arrow_forward</span>
+      </div>
+    </a>
+  </main>
+
+  <script>
+    (function () {
+      const svg = document.getElementById('ambient-dust');
+      const w = 1280, h = 900;
+      svg.setAttribute('viewBox', '0 0 ' + w + ' ' + h);
+      const pts = [];
+      for (let i = 0; i < 64; i++) {
+        const x = ((i * 197 + 43) % w);
+        const y = ((i * 313 + 79) % h);
+        const r = (i % 3 === 0) ? 1.4 : 0.9;
+        const fill = (i % 4 === 0) ? '#FFF6D6' : '#F5D076';
+        const op = (0.12 + (i % 5) * 0.06).toFixed(2);
+        pts.push('<circle cx="' + x + '" cy="' + y + '" r="' + r + '" fill="' + fill + '" fill-opacity="' + op + '"/>');
+      }
+      svg.innerHTML = pts.join('');
+    })();
+  </script>
+
+
+</body></html>

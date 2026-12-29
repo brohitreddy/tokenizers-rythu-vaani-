@@ -1,0 +1,6 @@
+{
+  "name": "RythuVaani (రైతువాణి)",
+  "description": "Zero-PII Telugu voice assistant helping Andhra Pradesh farmers check scheme eligibility and prepare an RSK Counter Pass.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

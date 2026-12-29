@@ -1,0 +1,253 @@
+<!DOCTYPE html><html lang="en" class="dark"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>4. Full-Screen RSK Counter Pass (Gold Spatial) — RythuVaani (రైతువాణి)</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="d2c73407c5f86c2b===../../design-systems/rythuvaani-gold/tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#F5D076',
+        'on-primary': '#11161A',
+        'gold-core': '#FFF6D6',
+        'amber-gold': '#D4A143',
+        'bronze-dust': '#7A5C28',
+        'warning-container': '#241D11',
+        'on-warning-container': '#F5D076',
+        'background': '#0D1014',
+        'mist-mid': '#1D242B',
+        'mist-edge': '#2A323A',
+        'on-background': '#F5F4EF',
+        'surface': '#0E1216',
+        'on-surface': '#F5F4EF',
+        'surface-subtle': '#161C22',
+        'on-surface-subtle': '#CBD2D9',
+        'on-surface-muted': '#9DA6B0',
+        'hairline': '#232A31',
+        'outline': '#38414B',
+        'emerald-dot': '#34D399',
+        'success-container': '#0E221B',
+        'on-success-container': '#6EE7B7',
+        'card-ivory': '#F8F7F2',
+        'card-ink': '#11161A',
+        'card-ink-muted': '#4B5563',
+        'card-border': '#E2DFD5',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'md': '12px',
+        'lg': '18px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '8px',
+        'gutter-sm': '12px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '36px',
+      },
+      fontFamily: {
+        'display': ['"Space Grotesk"', 'sans-serif'],
+        'headline': ['"Space Grotesk"', 'sans-serif'],
+        'title': ['"Space Grotesk"', 'sans-serif'],
+        'body': ['"Space Grotesk"', 'sans-serif'],
+        'label': ['"Space Grotesk"', 'sans-serif'],
+        'telugu': ['"Noto Sans Telugu"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-sm': ['28px', { lineHeight: '36px', letterSpacing: '-0.4px', fontWeight: '600' }],
+        'headline-lg': ['22px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'headline-md': ['18px', { lineHeight: '26px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-md': ['15px', { lineHeight: '22px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', fontWeight: '400' }],
+        'label-lg': ['13px', { lineHeight: '18px', letterSpacing: '0.6px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '1.2px', fontWeight: '500' }],
+        'telugu-lg': ['17px', { lineHeight: '26px', fontWeight: '600' }],
+        'telugu-md': ['15px', { lineHeight: '24px', fontWeight: '500' }],
+        'telugu-sm': ['13px', { lineHeight: '20px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '240ms',
+        'orb-pulse': '3200ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'orb-pulse': 'ease-in-out',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Telugu:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    .atmospheric-backdrop {
+      background:
+        radial-gradient(circle at 50% 35%, rgba(245, 208, 118, 0.1) 0%, rgba(13, 16, 20, 0) 48%),
+        radial-gradient(ellipse at 12% 18%, rgba(42, 50, 58, 0.55) 0%, rgba(13, 16, 20, 0) 55%),
+        radial-gradient(ellipse at 88% 82%, rgba(29, 36, 43, 0.65) 0%, rgba(13, 16, 20, 0) 55%),
+        #0D1014;
+    }
+  </style>
+</head>
+<body class="atmospheric-backdrop text-on-background font-body antialiased min-h-screen flex items-center justify-center p-gutter-md sm:p-gutter-lg relative overflow-x-hidden">
+
+  <!-- Ambient Golden-White Dust Speckles -->
+  <svg id="ambient-dust" class="pointer-events-none fixed inset-0 w-full h-full opacity-55" aria-hidden="true"></svg>
+
+  <!-- Open Atmospheric Full-Screen RSK Counter Pass (Blended with Champagne-Gold Spatial Theme, No Boxes) -->
+  <main class="relative z-10 w-full max-w-[820px] py-gutter-lg flex flex-col gap-gutter-lg">
+
+    <!-- Header + Top-Right Close Icon -->
+    <header class="flex items-start justify-between gap-gutter-md pb-gutter-md border-b border-white/10">
+      <div class="flex flex-col gap-1">
+        <div class="flex items-center gap-2">
+          <span class="w-2 h-2 rounded-full bg-emerald-dot" aria-hidden="true"></span>
+          <span class="font-label text-label-sm uppercase tracking-widest text-primary" data-design-text-token="label-sm">RYTHUVAANI • ZERO-PII PASS</span>
+        </div>
+        <h1 class="font-telugu text-headline-lg text-on-surface" data-design-text-token="headline-lg">రైతు సేవా కేంద్రం పాస్ • RSK Counter Pass</h1>
+        <p class="font-body text-body-md text-on-surface-muted" data-design-text-token="body-md">Sabbavaram • Ramaiah (Tenant / Koulu) • 2 Ac Paddy</p>
+      </div>
+      <a href="../rythuvaani-gold-idle/MainWorkspaceGold.html" aria-label="Close Full-Screen Pass" class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-white/[0.06] text-on-surface-subtle hover:text-on-surface hover:bg-white/15 transition-colors duration-state-change">
+        <span class="material-symbols-outlined text-[20px]" aria-hidden="true">close</span>
+      </a>
+    </header>
+
+    <!-- TOP HALF: BOLD TELUGU (Ordered Stops + Green/Gold Document Checklist) -->
+    <section aria-label="Telugu Counter Instructions" class="grid grid-cols-1 md:grid-cols-12 gap-gutter-xl pb-gutter-lg border-b border-white/10">
+      <div class="md:col-span-7 flex flex-col gap-gutter-md">
+        <h2 class="font-telugu text-telugu-lg text-primary" data-design-text-token="telugu-lg">వెళ్ళవలసిన క్రమం (తప్పనిసరి వరుస)</h2>
+        <ol class="flex flex-col gap-gutter-md">
+          <li class="flex items-start gap-gutter-md">
+            <div class="flex flex-col items-center">
+              <span class="w-7 h-7 rounded-full bg-warning-container text-primary border border-primary/40 font-label text-label-sm flex items-center justify-center shrink-0" data-design-text-token="label-sm">01</span>
+              <span class="w-px h-8 bg-white/15 mt-1" aria-hidden="true"></span>
+            </div>
+            <div>
+              <div class="font-telugu text-telugu-md text-on-surface" data-design-text-token="telugu-md">బ్యాంకు శాఖ • Bank Branch</div>
+              <p class="font-telugu text-telugu-sm text-on-surface-subtle mt-0.5" data-design-text-token="telugu-sm">మీ కొత్త బ్యాంకు ఖాతాకు ఆధార్-NPCI / DBT లింక్ ఫారం ఇవ్వండి.</p>
+            </div>
+          </li>
+          <li class="flex items-start gap-gutter-md">
+            <div class="flex flex-col items-center">
+              <span class="w-7 h-7 rounded-full bg-warning-container text-primary border border-primary/40 font-label text-label-sm flex items-center justify-center shrink-0" data-design-text-token="label-sm">02</span>
+              <span class="w-px h-8 bg-white/15 mt-1" aria-hidden="true"></span>
+            </div>
+            <div>
+              <div class="font-telugu text-telugu-md text-on-surface" data-design-text-token="telugu-md">గ్రామ సచివాలయం • Village Secretariat</div>
+              <p class="font-telugu text-telugu-sm text-on-surface-subtle mt-0.5" data-design-text-token="telugu-sm">భూ యజమానితో కలిసి CCRC కౌలు కార్డు కోసం దరఖాస్తు చేయండి.</p>
+            </div>
+          </li>
+          <li class="flex items-start gap-gutter-md">
+            <div class="flex flex-col items-center">
+              <span class="w-7 h-7 rounded-full bg-success-container text-on-success-container border border-emerald-dot/40 font-label text-label-sm flex items-center justify-center shrink-0" data-design-text-token="label-sm">03</span>
+            </div>
+            <div>
+              <div class="font-telugu text-telugu-md text-on-surface" data-design-text-token="telugu-md">రైతు సేవా కేంద్రం (RSK)</div>
+              <p class="font-telugu text-telugu-sm text-on-surface-subtle mt-0.5" data-design-text-token="telugu-sm">RSK కౌంటర్ వద్ద బయోమెట్రిక్ e-KYC పూర్తి చేసి పథకం నిర్ధారించండి.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+
+      <div class="md:col-span-5 md:border-l md:border-white/10 md:pl-gutter-lg flex flex-col gap-gutter-md">
+        <h2 class="font-telugu text-telugu-lg text-primary" data-design-text-token="telugu-lg">తీసుకెళ్ళాల్సిన పత్రాలు</h2>
+        <ul class="flex flex-col gap-3">
+          <li class="flex items-center gap-2.5 font-telugu text-telugu-sm text-on-surface" data-design-text-token="telugu-sm">
+            <span class="w-2 h-2 rounded-full bg-emerald-dot shrink-0" aria-hidden="true"></span>
+            <span>ఆధార్ లింక్ అయిన మొబైల్ ఫోన్</span>
+          </li>
+          <li class="flex items-center gap-2.5 font-telugu text-telugu-sm text-on-surface" data-design-text-token="telugu-sm">
+            <span class="w-2 h-2 rounded-full bg-emerald-dot shrink-0" aria-hidden="true"></span>
+            <span>కొత్త బ్యాంకు పాస్‌బుక్ (NPCI సీడింగ్)</span>
+          </li>
+          <li class="flex items-center gap-2.5 font-telugu text-telugu-sm text-gold-core" data-design-text-token="telugu-sm">
+            <span class="w-2 h-2 rounded-full bg-primary shrink-0" aria-hidden="true"></span>
+            <span>భూ యజమాని సంతకంతో CCRC సమ్మతి</span>
+          </li>
+          <li class="flex items-center gap-2.5 font-telugu text-telugu-sm text-on-surface" data-design-text-token="telugu-sm">
+            <span class="w-2 h-2 rounded-full bg-emerald-dot shrink-0" aria-hidden="true"></span>
+            <span>2 పాస్‌పోర్ట్ సైజు ఫోటోలు</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- BOTTOM HALF: CLEAN ENGLISH SUMMARY, BLOCKERS, HELPLINE, QR & DISCLAIMER -->
+    <section aria-label="English Summary and Verification" class="grid grid-cols-1 md:grid-cols-12 gap-gutter-lg items-center">
+      <div class="md:col-span-8 flex flex-col gap-2">
+        <div class="font-label text-label-sm uppercase tracking-widest text-on-surface-muted" data-design-text-token="label-sm">ENGLISH SUMMARY &amp; BLOCKERS</div>
+        <p class="font-body text-body-md text-on-surface-subtle" data-design-text-token="body-md">
+          <strong class="text-gold-core">Blockers Identified:</strong> Verbal lease requires a formal CCRC tenant card, and the newly opened bank account needs Aadhaar-NPCI/DBT seeding before Annadata Sukhibhava disbursement.
+        </p>
+        <div class="flex flex-wrap items-center gap-gutter-md pt-1 font-body text-body-md text-on-surface-muted">
+          <span>Portal: <strong class="text-on-surface">annadathasukhibhava.ap.gov.in</strong></span>
+          <span>Helpline: <strong class="text-primary">155251</strong></span>
+        </div>
+        <p class="font-label text-label-sm text-on-surface-muted pt-1" data-design-text-token="label-sm">
+          Preparation aid only — Zero PII (never asks for or stores Aadhaar, Bank Account, or OTP).
+        </p>
+      </div>
+
+      <div class="md:col-span-4 flex flex-col items-center md:items-end justify-center gap-2">
+        <div class="p-1.5 rounded-sm bg-card-ivory shadow-[0_0_24px_rgba(245,208,118,0.18)]">
+          <svg width="88" height="88" viewBox="0 0 88 88" fill="none" aria-label="Scannable RSK Pass QR">
+            <rect width="88" height="88" fill="#F8F7F2"></rect>
+            <rect x="4" y="4" width="24" height="24" stroke="#11161A" stroke-width="5"></rect><rect x="11" y="11" width="10" height="10" fill="#11161A"></rect>
+            <rect x="60" y="4" width="24" height="24" stroke="#11161A" stroke-width="5"></rect><rect x="67" y="11" width="10" height="10" fill="#11161A"></rect>
+            <rect x="4" y="60" width="24" height="24" stroke="#11161A" stroke-width="5"></rect><rect x="11" y="67" width="10" height="10" fill="#11161A"></rect>
+            <rect x="36" y="8" width="8" height="8" fill="#11161A"></rect><rect x="36" y="22" width="8" height="14" fill="#11161A"></rect>
+            <rect x="8" y="36" width="14" height="8" fill="#11161A"></rect><rect x="34" y="44" width="10" height="10" fill="#11161A"></rect>
+            <rect x="52" y="36" width="10" height="10" fill="#11161A"></rect><rect x="68" y="38" width="12" height="8" fill="#11161A"></rect>
+            <rect x="38" y="62" width="10" height="10" fill="#11161A"></rect><rect x="58" y="58" width="12" height="12" fill="#11161A"></rect>
+          </svg>
+        </div>
+        <span class="font-label text-label-sm tracking-widest text-on-surface-muted" data-design-text-token="label-sm">RV-SBM-204</span>
+      </div>
+    </section>
+
+    <!-- Bottom Action Bar -->
+    <footer class="pt-gutter-md border-t border-white/10 flex flex-wrap items-center justify-between gap-gutter-sm">
+      <div class="flex flex-wrap items-center gap-gutter-md">
+        <button type="button" class="inline-flex items-center gap-1.5 rounded-full bg-primary text-on-primary px-5 py-2 font-label text-label-sm hover:bg-gold-core transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[16px]" aria-hidden="true">share</span>
+          <span data-design-text-token="label-sm">Share WhatsApp</span>
+        </button>
+        <button type="button" class="inline-flex items-center gap-1.5 font-label text-label-sm text-on-surface-subtle hover:text-primary px-2 py-2">
+          <span class="material-symbols-outlined text-[16px]" aria-hidden="true">print</span>
+          <span data-design-text-token="label-sm">Print Pass</span>
+        </button>
+      </div>
+      <a href="../rythuvaani-gold-idle/MainWorkspaceGold.html" class="font-label text-label-sm text-on-surface-subtle hover:text-primary px-2 py-2">
+        <span data-design-text-token="label-sm">Back to Voice</span>
+      </a>
+    </footer>
+  </main>
+
+  <script>
+    (function () {
+      const dust = document.getElementById('ambient-dust');
+      dust.setAttribute('viewBox', '0 0 1280 900');
+      const dPts = [];
+      for (let i = 0; i < 64; i++) {
+        const x = ((i * 197 + 43) % 1280);
+        const y = ((i * 313 + 79) % 900);
+        const r = (i % 3 === 0) ? 1.4 : 0.9;
+        const fill = (i % 4 === 0) ? '#FFF6D6' : '#F5D076';
+        const op = (0.12 + (i % 5) * 0.06).toFixed(2);
+        dPts.push('<circle cx="' + x + '" cy="' + y + '" r="' + r + '" fill="' + fill + '" fill-opacity="' + op + '"/>');
+      }
+      dust.innerHTML = dPts.join('');
+    })();
+  </script>
+
+
+</body></html>
